@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Booking Form</title>
+</head>
+<body>
+
+    <h2>Hotel Booking Form</h2>
+
+    <form action="/submit-booking" method="POST">
+        <!-- Check-in Date -->
+        <div>
+            <label for="checkin">Check-in Date:</label><br>
+            <input type="date" id="checkin" name="checkin_date" required>
+        </div>
+        <br>
+
+        <!-- Check-out Date -->
+        <div>
+            <label for="checkout">Check-out Date:</label><br>
+            <input type="date" id="checkout" name="checkout_date" required>
+        </div>
+        <br>
+
+        <!-- Room Type -->
+        <div>
+            <label for="room-type">Room Type:</label><br>
+            <select id="room-type" name="room_type" required>
+                <option value="" disabled selected>Select room type</option>
+                <option value="single">Single Room</option>
+                <option value="double">Double Room</option>
+                <option value="suite">Suite</option>
+                <option value="deluxe">Deluxe Room</option>
+            </select>
+        </div>
+        <br>
+
+        <!-- Number of Guests -->
+        <div>
+            <label for="guests">Number of Guests:</label><br>
+            <input type="number" id="guests" name="number_of_guests" min="1" max="10" required>
+        </div>
+        <br>
+
+        <!-- Special Requests -->
+        <div>
+            <label for="special-requests">Special Requests:</label><br>
+            <textarea id="special-requests" name="special_requests" rows="4" cols="40" placeholder="Any specific requirements (e.g., quiet room, late check-in)"></textarea>
+        </div>
+        <br>
+
+        <!-- Submit Button -->
+        <button type="submit">Book Now</button>
+    </form>
+
+</body>
+</html>
